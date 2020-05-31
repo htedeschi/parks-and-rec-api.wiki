@@ -14,7 +14,7 @@ Make sure you have included the Authorization header with your token to use the 
 |Method|Endpoint|
 |--|--|
 |GET|[/api/v1/seasons](https://github.com/htedeschi/parks-and-rec-api/wiki/Seasons#get-apiv1seasons)|
-|GET|[/api/v1/seasons/{season}](https://github.com/htedeschi/parks-and-rec-api/wiki/Seasons##get-apiv1seasonsseason)|
+|GET|[/api/v1/seasons/{season}](https://github.com/htedeschi/parks-and-rec-api/wiki/Seasons#get-apiv1seasonsseason)|
 |GET|[/api/v1/seasons/ping](https://github.com/htedeschi/parks-and-rec-api/wiki/Seasons#get-apiv1seasonsping)|
 
 ### [GET] api/v1/seasons
