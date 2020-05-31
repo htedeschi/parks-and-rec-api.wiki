@@ -1,0 +1,7 @@
+- [Home](https://github.com/htedeschi/parks-and-rec-api/wiki)
+- [Getting Started](https://github.com/htedeschi/parks-and-rec-api/wiki/Getting-Started)
+- Endpoints
+	- [Band Names](https://github.com/htedeschi/parks-and-rec-api/wiki/Band-Names)
+	- [Characters](https://github.com/htedeschi/parks-and-rec-api/wiki/Characters)
+	- [Episodes](https://github.com/htedeschi/parks-and-rec-api/wiki/Episodes)
+	- [Seasons](https://github.com/htedeschi/parks-and-rec-api/wiki/Seasons)
