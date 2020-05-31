@@ -1,0 +1,1 @@
+Created by [Henrique Tedeschi](https://github.com/htedeschi). See the [Disclaimer](https://github.com/htedeschi/parks-and-rec-api/wiki#disclaimer).
