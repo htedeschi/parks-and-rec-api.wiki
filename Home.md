@@ -4,7 +4,13 @@
 Welcome to the Parks and Rec API Wiki. Here you will find all the information needed to get your project going by using this API.
 
 ## Pages
-- []()
+- [Home](https://github.com/htedeschi/parks-and-rec-api/wiki)
+- [Getting Started](https://github.com/htedeschi/parks-and-rec-api/wiki/Getting-Started)
+- Endpoints
+	- [Band Names](https://github.com/htedeschi/parks-and-rec-api/wiki/Band-Names)
+	- [Characters](https://github.com/htedeschi/parks-and-rec-api/wiki/Characters)
+	- [Episodes](https://github.com/htedeschi/parks-and-rec-api/wiki/Episodes)
+	- [Seasons](https://github.com/htedeschi/parks-and-rec-api/wiki/Seasons)
 
 ## Disclaimer
 All data provided from this API was scrubbed from Wikipedia following the [Wikipedia's Text of Creative Commons Attribution-ShareAlike 3.0 Unported License](https://en.wikipedia.org/wiki/Wikipedia:Text_of_Creative_Commons_Attribution-ShareAlike_3.0_Unported_License). This API is NOT an official API, and it is provided *"as is"* without expressed or implied warranty of any kind. Please use at your own risk and discretion.
