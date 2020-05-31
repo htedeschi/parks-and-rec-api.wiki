@@ -13,9 +13,9 @@ Make sure you have included the Authorization header with your token to use the 
 ## Endpoints
 |Method|Endpoint|
 |--|--|
-|GET|[/api/v1/bandnames](https://github.com/htedeschi/parks-and-rec-api/wiki/_new#get-apiv1bandnames)|
-|GET|[/api/v1/bandnames/{name}](https://github.com/htedeschi/parks-and-rec-api/wiki/_new#get-apiv1bandnamesname)|
-|GET|[/api/v1/bandnames/ping](https://github.com/htedeschi/parks-and-rec-api/wiki/_new#get-apiv1bandnamesping)|
+|GET|[/api/v1/bandnames](https://github.com/htedeschi/parks-and-rec-api/wiki/Band-Names#get-apiv1bandnames)|
+|GET|[/api/v1/bandnames/{name}](https://github.com/htedeschi/parks-and-rec-api/wiki/Band-Names#get-apiv1bandnamesname)|
+|GET|[/api/v1/bandnames/ping](https://github.com/htedeschi/parks-and-rec-api/wiki/Band-Names#get-apiv1bandnamesping)|
 
 ### [GET] api/v1/bandnames
 When reaching this endpoint, the response will be like this:
